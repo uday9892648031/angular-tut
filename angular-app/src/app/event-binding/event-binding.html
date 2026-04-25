@@ -1,0 +1,11 @@
+<p>Counter: {{count}}</p>
+
+<button (click)="increment()">Increment</button>
+<button (click)="decrement()">Decrement</button>
+<button (click)="reset()">Reset</button>
+<br/>
+<p>Greeting: {{name}}</p>
+<button (click)="getVal('Uday')">Greet</button>
+<br/>
+<p>Event name: {{eventName}}</p>
+<input type="text" (input)="onInputChange($event)" placeholder="Type here" />

@@ -1,0 +1,1 @@
+Event binding lets you listen to user actions (click, input, hover, etc.) in HTML and call functions in your TypeScript code.
